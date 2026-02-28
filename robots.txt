@@ -1,4 +1,6 @@
+# Robots.txt for REDZONE Security Solutions
 User-agent: *
 Allow: /
 
-Sitemap: https://redzonesecuritysolutions.com/sitemap.xml
+# Sitemap Location
+Sitemap: https://redzoneindia.solutions/sitemap.xml
